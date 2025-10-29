@@ -267,6 +267,10 @@ class HomeScreen extends StatelessWidget {
 
   Widget _buildFeatureGrid(BuildContext context, bool isTablet) {
     final features = [
+      {'icon': '🕌', 'label': 'Prayer Times', 'color': Colors.tealAccent, 'route': '/prayer'},
+      {'icon': '📖', 'label': 'Hadith', 'color': Colors.amberAccent, 'route': '/hadith'},
+      //future update
+      {'icon': '🔊', 'label': 'Quran Audio', 'color': Colors.purpleAccent, 'route': '/quran-audio'},
       {'icon': '🔔', 'label': 'Reminder', 'color': AppColors.primaryBlue, 'route': '/reminder'},
       {'icon': '💡', 'label': 'Memorize', 'color': Colors.orangeAccent, 'route': '/memorize'},
       {'icon': '🎵', 'label': 'Ruqiyah', 'color': Colors.cyanAccent, 'route': '/ruqiyah'},

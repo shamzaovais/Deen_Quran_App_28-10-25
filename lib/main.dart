@@ -7,6 +7,9 @@ import 'package:deen_quran/viewmodels/Provider/auth/reset_password_view_model.da
 import 'package:deen_quran/viewmodels/Provider/home/Qibla_view_model.dart';
 import 'package:deen_quran/viewmodels/Provider/home/Tasbih_view_model.dart';
 import 'package:deen_quran/viewmodels/Provider/home/homescreen_view_model.dart';
+import 'package:deen_quran/viewmodels/Provider/home/HadithViewModel.dart';
+import 'package:deen_quran/viewmodels/Provider/home/PrayerViewModel.dart';
+import 'package:deen_quran/viewmodels/Provider/home/QuranAudioViewModel.dart';
 import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
@@ -32,14 +35,15 @@ class MyApp extends StatelessWidget {
         ChangeNotifierProvider(create: (_) => AppProvider()),
         ChangeNotifierProvider(create: (_) => QiblaProvider()),
         ChangeNotifierProvider(create: (_) => TasbihProvider()),
+        ChangeNotifierProvider(create: (_) => PrayerViewModel()),
+        ChangeNotifierProvider(create: (_) => HadithViewModel()),
+        ChangeNotifierProvider(create: (_) => QuranAudioViewModel()),
         // Add other providers for other ViewModels here
       ],
       child: MaterialApp(
         title: 'Deen app',
         debugShowCheckedModeBanner: false,
-        theme: ThemeData(
-          primarySwatch: Colors.blue,
-        ),
+        theme: ThemeData(primarySwatch: Colors.blue),
         // The initial route is the splash screen.
         initialRoute: RoutesName.splash,
         // The onGenerateRoute callback handles all navigation.

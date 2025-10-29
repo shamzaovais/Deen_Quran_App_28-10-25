@@ -1,12 +1,15 @@
 class RoutesName {
   static const String splash = 'splash_screen';
   static const String home = 'home_screen';
-  static const String login = 'login_screen';
+  static const String login = 'Login_screen';
   static const String forgetPassword = 'forget_password_screen';
   static const String otp = 'otp_screen';
   static const String resetPassword = 'reset_password_screen';
   static const String createAccount = 'create_account_screen';
 
+  static const String prayer = '/prayer';
+  static const String hadith = '/hadith';
+  static const String quranAudio = '/quran-audio';
   static const String main = '/';
   static const String qibla = '/qibla';
   static const String tasbih = '/tasbih';

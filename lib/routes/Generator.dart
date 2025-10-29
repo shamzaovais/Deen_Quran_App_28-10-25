@@ -6,6 +6,10 @@ import '../views/auth/Forget_screen.dart';
 import '../views/auth/OTP_screen.dart';
 import '../views/auth/reset_password.dart';
 import '../views/home/MainScreen.dart';
+import '../views/home/widgets/pend/QuranAudioScreen.dart';
+import '../views/home/widgets/pend/PrayerScreen.dart';
+import '../views/home/HadithScreen.dart';
+
 import 'names.dart';
 
 class Routes {
@@ -30,23 +34,28 @@ class Routes {
         final args = settings.arguments as Map<String, dynamic>?;
         final fromCreateAccount = args?['fromCreateAccount'] ?? true;
         return MaterialPageRoute(
-          builder: (_) => OTPScreen(fromCreateAccount: fromCreateAccount),
-        );
+          builder: (_) => OTPScreen(fromCreateAccount: fromCreateAccount));
 
       case RoutesName.home:
         return MaterialPageRoute(builder: (_) => const MainScreen());
 
+      case RoutesName.prayer:
+        return MaterialPageRoute(builder: (_) => const PrayerScreen());
+
+      case RoutesName.hadith:
+        return MaterialPageRoute(builder: (_) => const HadithScreen());
+
+      case RoutesName.quranAudio:
+        return MaterialPageRoute(builder: (_) => const QuranAudioScreen());
+
       //case RoutesName.reminder:
-       // return MaterialPageRoute(builder: (_) => const ReminderScreen());
+      // return MaterialPageRoute(builder: (_) => const ReminderScreen());
 
       default:
         return MaterialPageRoute(
           builder: (_) => const Scaffold(
             body: Center(
-              child: Text(
-                'No route defined',
-                style: TextStyle(fontSize: 18),
-              ),
+              child: Text('No route defined', style: TextStyle(fontSize: 18)),
             ),
           ),
         );
